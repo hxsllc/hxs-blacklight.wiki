@@ -52,3 +52,12 @@ The result will be:
 
     Q1300 ["P10", "P12", "P14", "P16", "P18", "P19", "P21", "P23", "P29", "P3", "P30", "P32", "P34", "P35", "P41"]
     [{"mainsnak"=>{"snaktype"=>"value", "property"=>"P16", "datavalue"=>{"value"=>{"entity-type"=>"item", "numeric-id"=>3, "id"=>"Q3"}, "type"=>"wikibase-entityid"}, "datatype"=>"wikibase-item"}, "type"=>"statement", "id"=>"Q1300$AF18C2BA-0E76-4882-AE53-90450F328BA4", "rank"=>"normal"}]
+
+Because the contents of `item-claims-P16` is wrapped in [ ] brackets, we can't directly extract the keys.
+
+wikibase4.rb:21:in `block in <main>': undefined method `keys' for nil:NilClass (NoMethodError)
+
+      p @P16.keys
+            ^^^^^
+	from wikibase4.rb:14:in `each'
+	from wikibase4.rb:14:in `<main>'
