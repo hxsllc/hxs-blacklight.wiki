@@ -5,6 +5,7 @@ Here is a simple program which loads the export.json file into a Ruby variable u
 Inside of each property array, we may find further `qualifiers` present. Qualifiers are stored in `qualifiers`, at the same level as `mainsnak`. 
 
 Example: `item["claims"]["P16"][]["mainsnak"]`
+
 Example: `item["claims"]["P16"][]["qualifiers"]`
 
     ## import Ruby functions
