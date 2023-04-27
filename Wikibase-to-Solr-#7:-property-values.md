@@ -55,7 +55,7 @@ The resulting output for querying P16 across all items will look like:
     ["mainsnak", "type", "id", "rank"]
     {"entity-type"=>"item", "numeric-id"=>3, "id"=>"Q3"}
 
-As you can see, in the case of P16, the value we want - Q1, Q2, Q3 - is actually inside another array. This is the case for all properties that reference a Linked Data Authority term.
+As you can see, in the case of P16, the value we want - Q1, Q2, Q3 - is actually inside another array. This is the case for all properties that reference a Linked Data Authority term. More on this in a later example.
 
 Now we need to reveal the data within each `property` within each `item`:
 
@@ -146,3 +146,9 @@ In this code, no errors are encountered because we are only exploring the keys t
     "P41"
     https://colenda.library.upenn.edu/phalt/iiif/2/81431-p3ff3m111/manifest
     --
+
+Note the variety of data contained within the property value:
+
+1. A string, e.g. `Many edges and corners of leaves mended with paper.`
+2. A time array, e.g. `{"time"=>"+2023-03-17T00:00:00Z", "timezone"=>0, "before"=>0, "after"=>0, "precision"=>11, "calendarmodel"=>"http://www.wikidata.org/entity/Q1985727"}`
+3. A Linked Data Authority term reference, e.g. `{"entity-type"=>"item", "numeric-id"=>4, "id"=>"Q4"}`
