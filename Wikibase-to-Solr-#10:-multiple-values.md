@@ -167,71 +167,72 @@ So `each_key` may have a single instance or multiple. We can't use `each` instea
     end
 
 Output:
-P18 contains:
-      Tables (Data)
-      >> QP20 contains
-        {"entity-type"=>"item", "numeric-id"=>932, "id"=>"Q932"}
-      Tables (Data)
-      >> QP20 contains
-        {"entity-type"=>"item", "numeric-id"=>932, "id"=>"Q932"}
-      Annotations (Provenance)
-      Manuscripts, Arabic
-      >> QP20 contains
-        {"entity-type"=>"item", "numeric-id"=>771, "id"=>"Q771"}
-      Manuscripts, 14th century
-      >> QP20 contains
-        {"entity-type"=>"item", "numeric-id"=>819, "id"=>"Q819"}
-        {"entity-type"=>"item", "numeric-id"=>830, "id"=>"Q830"}
-      Treatises
-      >> QP20 contains
-        {"entity-type"=>"item", "numeric-id"=>883, "id"=>"Q883"}
-      Codices (bound manuscripts)
-      >> QP20 contains
-        {"entity-type"=>"item", "numeric-id"=>813, "id"=>"Q813"}
-      Diagrams
-      >> QP20 contains
-        {"entity-type"=>"item", "numeric-id"=>884, "id"=>"Q884"}
-      Manuscripts, Medieval
-      >> QP20 contains
-        {"entity-type"=>"item", "numeric-id"=>888, "id"=>"Q888"}
+
+    P18 contains:
+    Tables (Data)
+    >> QP20 contains
+      {"entity-type"=>"item", "numeric-id"=>932, "id"=>"Q932"}
+    Tables (Data)
+    >> QP20 contains
+      {"entity-type"=>"item", "numeric-id"=>932, "id"=>"Q932"}
+    Annotations (Provenance)
+    Manuscripts, Arabic
+    >> QP20 contains
+      {"entity-type"=>"item", "numeric-id"=>771, "id"=>"Q771"}
+    Manuscripts, 14th century
+    >> QP20 contains
+      {"entity-type"=>"item", "numeric-id"=>819, "id"=>"Q819"}
+      {"entity-type"=>"item", "numeric-id"=>830, "id"=>"Q830"}
+    Treatises
+    >> QP20 contains
+      {"entity-type"=>"item", "numeric-id"=>883, "id"=>"Q883"}
+    Codices (bound manuscripts)
+    >> QP20 contains
+      {"entity-type"=>"item", "numeric-id"=>813, "id"=>"Q813"}
+    Diagrams
+    >> QP20 contains
+      {"entity-type"=>"item", "numeric-id"=>884, "id"=>"Q884"}
+    Manuscripts, Medieval
+    >> QP20 contains
+      {"entity-type"=>"item", "numeric-id"=>888, "id"=>"Q888"}
     P19 contains:
-      Astronomy--Early works to 1800
-      >> QP20 contains
-        {"entity-type"=>"item", "numeric-id"=>936, "id"=>"Q936"}
-        {"entity-type"=>"item", "numeric-id"=>871, "id"=>"Q871"}
-      Astronomy
-      >> QP20 contains
-        {"entity-type"=>"item", "numeric-id"=>936, "id"=>"Q936"}
+    Astronomy--Early works to 1800
+    >> QP20 contains
+      {"entity-type"=>"item", "numeric-id"=>936, "id"=>"Q936"}
+      {"entity-type"=>"item", "numeric-id"=>871, "id"=>"Q871"}
+    Astronomy
+    >> QP20 contains
+      {"entity-type"=>"item", "numeric-id"=>936, "id"=>"Q936"}
     P21 contains:
-      Arabic
-      >> QP22 contains
-        {"entity-type"=>"item", "numeric-id"=>977, "id"=>"Q977"}
+    Arabic
+    >> QP22 contains
+      {"entity-type"=>"item", "numeric-id"=>977, "id"=>"Q977"}
     P23 contains:
-      1381
-      >> QP25 contains
-        {"time"=>"+1301-01-01T00:00:00Z", "timezone"=>0, "before"=>0, "after"=>0, "precision"=>7, "calendarmodel"=>"http://www.wikidata.org/entity/Q1985727"}
-      >> QP24 contains
-        {"entity-type"=>"item", "numeric-id"=>97, "id"=>"Q97"}
-      >> QP37 contains
-        {"time"=>"+1381-01-01T00:00:00Z", "timezone"=>0, "before"=>0, "after"=>0, "precision"=>9, "calendarmodel"=>"http://www.wikidata.org/entity/Q1985727"}
-      >> QP36 contains
-        {"time"=>"+1381-12-31T00:00:00Z", "timezone"=>0, "before"=>0, "after"=>0, "precision"=>9, "calendarmodel"=>"http://www.wikidata.org/entity/Q1985727"}
+    1381
+    >> QP25 contains
+      {"time"=>"+1301-01-01T00:00:00Z", "timezone"=>0, "before"=>0, "after"=>0, "precision"=>7, "calendarmodel"=>"http://www.wikidata.org/entity/Q1985727"}
+    >> QP24 contains
+      {"entity-type"=>"item", "numeric-id"=>97, "id"=>"Q97"}
+    >> QP37 contains
+      {"time"=>"+1381-01-01T00:00:00Z", "timezone"=>0, "before"=>0, "after"=>0, "precision"=>9, "calendarmodel"=>"http://www.wikidata.org/entity/Q1985727"}
+    >> QP36 contains
+      {"time"=>"+1381-12-31T00:00:00Z", "timezone"=>0, "before"=>0, "after"=>0, "precision"=>9, "calendarmodel"=>"http://www.wikidata.org/entity/Q1985727"}
     P29 contains:
-      Extent: i, 174, i leaves : paper ; 280 x 215 (220 x 145) mm bound to 280 x 225 mm.
+    Extent: i, 174, i leaves : paper ; 280 x 215 (220 x 145) mm bound to 280 x 225 mm.
     P3 contains:
-      {"entity-type"=>"item", "numeric-id"=>1299, "id"=>"Q1299"}
+    {"entity-type"=>"item", "numeric-id"=>1299, "id"=>"Q1299"}
     P30 contains:
-      paper
-      >> QP31 contains
-        {"entity-type"=>"item", "numeric-id"=>27, "id"=>"Q27"}
+    paper
+    >> QP31 contains
+      {"entity-type"=>"item", "numeric-id"=>27, "id"=>"Q27"}
     P32 contains:
-      Many edges and corners of leaves mended with paper.
-      Title from title page (f. 1r).
-      Ms. codex.
+    Many edges and corners of leaves mended with paper.
+    Title from title page (f. 1r).
+    Ms. codex.
     P34 contains:
-      {"time"=>"+2023-03-17T00:00:00Z", "timezone"=>0, "before"=>0, "after"=>0, "precision"=>11, "calendarmodel"=>"http://www.wikidata.org/entity/Q1985727"}
+    {"time"=>"+2023-03-17T00:00:00Z", "timezone"=>0, "before"=>0, "after"=>0, "precision"=>11, "calendarmodel"=>"http://www.wikidata.org/entity/Q1985727"}
     P35 contains:
-      {"time"=>"+2023-03-17T00:00:00Z", "timezone"=>0, "before"=>0, "after"=>0, "precision"=>11, "calendarmodel"=>"http://www.wikidata.org/entity/Q1985727"}
+    {"time"=>"+2023-03-17T00:00:00Z", "timezone"=>0, "before"=>0, "after"=>0, "precision"=>11, "calendarmodel"=>"http://www.wikidata.org/entity/Q1985727"}
     P41 contains:
-      https://colenda.library.upenn.edu/phalt/iiif/2/81431-p3ff3m111/manifest
+    https://colenda.library.upenn.edu/phalt/iiif/2/81431-p3ff3m111/manifest
     --
