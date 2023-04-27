@@ -27,6 +27,11 @@ Building on example #3, we add `instance of` to identify what type of entity eac
 
 The output will look like this:
 
-    Q1298 ["type", "id", "labels", "descriptions", "aliases", "claims", "sitelinks", "lastrevid"]
-    Q1299 ["type", "id", "labels", "descriptions", "aliases", "claims", "sitelinks", "lastrevid"]
-    Q1300 ["type", "id", "labels", "descriptions", "aliases", "claims", "sitelinks", "lastrevid"]
+    ...
+    Q18 Q17 ["type", "id", "labels", "descriptions", "aliases", "claims", "sitelinks", "lastrevid"]
+    Q19 Q17 ["type", "id", "labels", "descriptions", "aliases", "claims", "sitelinks", "lastrevid"]
+    Q20 Q17 ["type", "id", "labels", "descriptions", "aliases", "claims", "sitelinks", "lastrevid"]
+    ...
+    Q1298 Q2 ["type", "id", "labels", "descriptions", "aliases", "claims", "sitelinks", "lastrevid"]
+    Q1299 Q1 ["type", "id", "labels", "descriptions", "aliases", "claims", "sitelinks", "lastrevid"]
+    Q1300 Q3 ["type", "id", "labels", "descriptions", "aliases", "claims", "sitelinks", "lastrevid"]
