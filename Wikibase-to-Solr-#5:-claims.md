@@ -69,3 +69,6 @@ Additionally, because some items don't have a P16 claim, we can't use first with
     from wikibase4.rb:14:in `each'
     from wikibase4.rb:14:in `<main>'
 
+And to further complicate things, in special cases a property may contain multiple arrays, representing multiple values for the same property. An example of this will come later.
+
+
