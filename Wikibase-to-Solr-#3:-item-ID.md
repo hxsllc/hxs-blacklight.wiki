@@ -2,7 +2,7 @@ To understand the Wikibase to Solr script, it is useful to first understand the 
 
 Here is a simple program which loads the export.json file into a Ruby variable using the JSON library, and then iterates over each item.
 
-Here we add `item["id"]` to extract the Wikibase ID for each item.
+Building on example #2, we add `item["id"]` to extract the Wikibase ID for each item.
 
     ## import Ruby functions
     require 'json'
