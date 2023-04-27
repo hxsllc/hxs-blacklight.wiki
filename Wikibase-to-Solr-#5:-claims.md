@@ -55,8 +55,7 @@ The result will be:
 
 Because the contents of `item-claims-P16` is wrapped in [ ] brackets, we can't directly extract the keys.
 
-wikibase4.rb:21:in `block in <main>': undefined method `keys' for nil:NilClass (NoMethodError)
-
+      wikibase4.rb:21:in `block in <main>': undefined method `keys' for nil:NilClass (NoMethodError)
       p @P16.keys
             ^^^^^
 	from wikibase4.rb:14:in `each'
