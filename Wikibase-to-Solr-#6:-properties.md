@@ -36,3 +36,4 @@ The output will look like this:
     Q1300 ["P10", "P12", "P14", "P16", "P18", "P19", "P21", "P23", "P29", "P3", "P30", "P32", "P34", "P35", "P41"]
     ["mainsnak", "type", "id", "rank"]
 
+All property arrays contain the same top-level keys: `mainsnak`, `type`, `id`, and `rank`.
