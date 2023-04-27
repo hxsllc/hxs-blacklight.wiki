@@ -56,21 +56,21 @@ The resulting output reveals every property, the property value, the property's 
     P12 Almagest.
     P14 Ptolemy, active 2nd century
     P15
-[{"snaktype"=>"value", "property"=>"P15", "hash"=>"733791245a0cbbf63f406704649c533b5141f574", "datavalue"=>{"value"=>{"entity-type"=>"item", "numeric-id"=>35, "id"=>"Q35"}, "type"=>"wikibase-entityid"}, "datatype"=>"wikibase-item"}]
+    [{"snaktype"=>"value", "property"=>"P15", "hash"=>"733791245a0cbbf63f406704649c533b5141f574", "datavalue"=>{"value"=>{"entity-type"=>"item", "numeric-id"=>35, "id"=>"Q35"}, "type"=>"wikibase-entityid"}, "datatype"=>"wikibase-item"}]
     P13
     [{"snaktype"=>"value", "property"=>"P13", "hash"=>"5479ba95a7bc7b1dbf37ab33cb37d2d4555458e6", "datavalue"=>{"value"=>"بطليموس، active 2nd century", "type"=>"string"}, "datatype"=>"string"}]
     P17
-[{"snaktype"=>"value", "property"=>"P17", "hash"=>"306e4a01682fb3824816d0feec2f4054d6612d28", "datavalue"=>{"value"=>{"entity-type"=>"item", "numeric-id"=>315, "id"=>"Q315"}, "type"=>"wikibase-entityid"}, "datatype"=>"wikibase-item"}]
+    [{"snaktype"=>"value", "property"=>"P17", "hash"=>"306e4a01682fb3824816d0feec2f4054d6612d28", "datavalue"=>{"value"=>{"entity-type"=>"item", "numeric-id"=>315, "id"=>"Q315"}, "type"=>"wikibase-entityid"}, "datatype"=>"wikibase-item"}]
     P16 {"entity-type"=>"item", "numeric-id"=>3, "id"=>"Q3"}
     P18 Tables (Data)
     P20
-[{"snaktype"=>"value", "property"=>"P20", "hash"=>"4a5b480b7cc0ec4adc458b3ac2e17c780bc328ab", "datavalue"=>{"value"=>{"entity-type"=>"item", "numeric-id"=>932, "id"=>"Q932"}, "type"=>"wikibase-entityid"}, "datatype"=>"wikibase-item"}]
+    [{"snaktype"=>"value", "property"=>"P20", "hash"=>"4a5b480b7cc0ec4adc458b3ac2e17c780bc328ab", "datavalue"=>{"value"=>{"entity-type"=>"item", "numeric-id"=>932, "id"=>"Q932"}, "type"=>"wikibase-entityid"}, "datatype"=>"wikibase-item"}]
     P19 Astronomy--Early works to 1800
     P20
     [{"snaktype"=>"value", "property"=>"P20", "hash"=>"17bdacf5c4a6a35b34de9f49c7c2391f5feabffd", "datavalue"=>{"value"=>{"entity-type"=>"item", "numeric-id"=>936, "id"=>"Q936"}, "type"=>"wikibase-entityid"}, "datatype"=>"wikibase-item"}, {"snaktype"=>"value", "property"=>"P20", "hash"=>"f23c31b91ef91affe0ac7e35c5dd7609bb3b6293", "datavalue"=>{"value"=>{"entity-type"=>"item", "numeric-id"=>871, "id"=>"Q871"}, "type"=>"wikibase-entityid"}, "datatype"=>"wikibase-item"}]
     P21 Arabic
     P22
-[{"snaktype"=>"value", "property"=>"P22", "hash"=>"181666f3d77963a519c980883fbd2eea2af5acac", "datavalue"=>{"value"=>{"entity-type"=>"item", "numeric-id"=>977, "id"=>"Q977"}, "type"=>"wikibase-entityid"}, "datatype"=>"wikibase-item"}]
+    [{"snaktype"=>"value", "property"=>"P22", "hash"=>"181666f3d77963a519c980883fbd2eea2af5acac", "datavalue"=>{"value"=>{"entity-type"=>"item", "numeric-id"=>977, "id"=>"Q977"}, "type"=>"wikibase-entityid"}, "datatype"=>"wikibase-item"}]
     P23 1381
     P25
     [{"snaktype"=>"value", "property"=>"P25", "hash"=>"d54951c1291e69356cc97ad03e0bcde559341150", "datavalue"=>{"value"=>{"time"=>"+1301-01-01T00:00:00Z", "timezone"=>0, "before"=>0, "after"=>0, "precision"=>7, "calendarmodel"=>"http://www.wikidata.org/entity/Q1985727"}, "type"=>"time"}, "datatype"=>"time"}]
@@ -140,7 +140,4 @@ Output:
     P41 https://colenda.library.upenn.edu/phalt/iiif/2/81431-p3ff3m111/manifest
 
 However, we also know that sometimes there is MORE THAN ONE occurrence of a property. At the time of writing, this only occurs in qualifiers of properties, not in item properties. But even if 99% of the data is 1:1, we have to catch the times when there are multiple values.
-
-
-
 
