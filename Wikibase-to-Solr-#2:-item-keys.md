@@ -2,7 +2,7 @@ To understand the Wikibase to Solr script, it is useful to first understand the 
 
 Here is a simple program which loads the export.json file into a Ruby variable using the JSON library, and then iterates over each item.
 
-Here we want to see what top-level keys are part of each item.
+Here we use `item.keys` to see what top-level keys are part of each item.
 
     ## import Ruby functions
     require 'json'
