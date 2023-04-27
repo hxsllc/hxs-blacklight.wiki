@@ -25,7 +25,6 @@ Here we add `item["id"]` to extract the Wikibase ID for each item.
 
 The output will look like this:
 
-    ["type", "id", "labels", "descriptions", "aliases", "claims", "sitelinks", "lastrevid"]
-    ["type", "id", "labels", "descriptions", "aliases", "claims", "sitelinks", "lastrevid"]
-    ["type", "id", "labels", "descriptions", "aliases", "claims", "sitelinks", "lastrevid"]
-    ["type", "id", "labels", "descriptions", "aliases", "claims", "sitelinks", "lastrevid"]
+    Q1298 ["type", "id", "labels", "descriptions", "aliases", "claims", "sitelinks", "lastrevid"]
+    Q1299 ["type", "id", "labels", "descriptions", "aliases", "claims", "sitelinks", "lastrevid"]
+    Q1300 ["type", "id", "labels", "descriptions", "aliases", "claims", "sitelinks", "lastrevid"]
