@@ -53,7 +53,7 @@ In any given property or qualifier, there may be multiple values present.
 
 The output reveals the key count for each property and qualifier.
 
-Q1300
+    Q1300
     P10 contains 1 values
     1st value: Kitāb al-Majisṭī
     QP13 contains 1 values
