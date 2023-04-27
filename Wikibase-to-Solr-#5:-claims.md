@@ -60,3 +60,12 @@ Because the contents of `item-claims-P16` is wrapped in [ ] brackets, we can't d
           ^^^^^
     from wikibase4.rb:14:in `each'
     from wikibase4.rb:14:in `<main>'
+
+Additionally, because some items don't have a P16 claim, we can't use first without causing errors either.
+
+    wikibase4.rb:21:in `block in <main>': undefined method `keys' for nil:NilClass (NoMethodError)
+    p @P16.first
+          ^^^^^
+    from wikibase4.rb:14:in `each'
+    from wikibase4.rb:14:in `<main>'
+
