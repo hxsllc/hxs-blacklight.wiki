@@ -236,3 +236,9 @@ Output:
     P41 contains:
     https://colenda.library.upenn.edu/phalt/iiif/2/81431-p3ff3m111/manifest
     --
+
+Now we have fully parsed the entire JSON export and extracted the information we care about, without missing any values. The next step is to combine, translate, and transform the data into the final data that is required for display in the Blacklight interface.
+
+1. Combine = combine the "as recorded value" with its Linked Data Authority term and URI
+2. Translate = replace Linked Data Authority term references (e.g. Q27) with their actual text/string values, as well as process the "time" data
+3. Transform = apply requested business logic to e.g. generate distinct fields for each name role, utilizing the qualifier data for an associated name
