@@ -27,6 +27,28 @@ Breaking down example #4, we explore `claims` and why we need to "dig" in a cert
 
 The output will look like this:
 
+    Q1 []
+    Q2 []
+    Q3 []
+    Q4 []
+    Q5 []
+    Q6 []
+    Q7 []
+    Q8 ["P47"]
+    Q9 ["P47"]
+    ...
     Q1298 ["P16", "P38", "P5", "P6", "P7", "P8", "P9"]
     Q1299 ["P1", "P16", "P2"]
     Q1300 ["P10", "P12", "P14", "P16", "P18", "P19", "P21", "P23", "P29", "P3", "P30", "P32", "P34", "P35", "P41"]
+
+As you can see, there are an arbitrary number of keys within each `item-claims` array, including some items with no keys.
+
+If we explore a particular property, in this case adding P16 to the above script:
+
+    @P16 = @claims["P16"]
+    p @P16
+
+The result will be:
+
+    Q1300 ["P10", "P12", "P14", "P16", "P18", "P19", "P21", "P23", "P29", "P3", "P30", "P32", "P34", "P35", "P41"]
+    [{"mainsnak"=>{"snaktype"=>"value", "property"=>"P16", "datavalue"=>{"value"=>{"entity-type"=>"item", "numeric-id"=>3, "id"=>"Q3"}, "type"=>"wikibase-entityid"}, "datatype"=>"wikibase-item"}, "type"=>"statement", "id"=>"Q1300$AF18C2BA-0E76-4882-AE53-90450F328BA4", "rank"=>"normal"}]
