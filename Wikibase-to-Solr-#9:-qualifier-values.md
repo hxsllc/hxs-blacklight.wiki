@@ -122,7 +122,7 @@ Output:
     {"entity-type"=>"item", "numeric-id"=>977, "id"=>"Q977"}
     P23 1381
     P25
-{"time"=>"+1301-01-01T00:00:00Z", "timezone"=>0, "before"=>0, "after"=>0, "precision"=>7, "calendarmodel"=>"http://www.wikidata.org/entity/Q1985727"}
+    {"time"=>"+1301-01-01T00:00:00Z", "timezone"=>0, "before"=>0, "after"=>0, "precision"=>7, "calendarmodel"=>"http://www.wikidata.org/entity/Q1985727"}
     P24
     {"entity-type"=>"item", "numeric-id"=>97, "id"=>"Q97"}
     P37
