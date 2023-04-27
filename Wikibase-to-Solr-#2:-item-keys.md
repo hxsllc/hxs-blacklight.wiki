@@ -20,3 +20,10 @@ Here we use `item.keys` to see what top-level keys are part of each item.
     data.each do |item|
        p item.keys
     end
+
+The output will look like this:
+
+    ["type", "id", "labels", "descriptions", "aliases", "claims", "sitelinks", "lastrevid"]
+    ["type", "id", "labels", "descriptions", "aliases", "claims", "sitelinks", "lastrevid"]
+    ["type", "id", "labels", "descriptions", "aliases", "claims", "sitelinks", "lastrevid"]
+    ["type", "id", "labels", "descriptions", "aliases", "claims", "sitelinks", "lastrevid"]
