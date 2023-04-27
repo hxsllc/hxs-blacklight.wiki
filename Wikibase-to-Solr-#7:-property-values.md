@@ -2,7 +2,7 @@ To understand the Wikibase to Solr script, it is useful to first understand the 
 
 Here is a simple program which loads the export.json file into a Ruby variable using the JSON library, and then iterates over each item.
 
-Continuing with example #6, we need to extract the property value from the property array safely without breaking the loop. Property values are stored within `mainsnak`-`datavalue`-`value`, within `item`-`claims`-`[Pxx]`.
+Continuing with example #6, we need to extract the property value from the property array safely without breaking the loop. Property values are stored within `mainsnak`-`datavalue`-`value`, which is found within `item`-`claims`-`[Pxx]`.
 
 Example: `item["claims"]["P16"][]["mainsnak"]["datavalue"]["value"]`
 
