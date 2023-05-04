@@ -1,12 +1,13 @@
-In this completed loop script, every single value that we want to process or extract from the Wikibase JSON export is available.
+In this completed loop script, every single value that we want to process or extract from the Wikibase JSON export is expressed/available via the below variables.
 
-- item_ID
-- item_CLAIMS contains propertyID
-- item_PROPERTY_ARRAY is an array of data for a particular propertyID which contains one or many propertyInstance arrays
-- item_PROPERTY_VALUE is the value of the property, which may be a string or an array/hash depending on the property
-- item_PROPERTY_QUALIFIERS is an array of sub-properties for a particular propertyID, containing one or many qualifier=>qualifierArray elements
-- item_PROPERTY_QUALIFIER_VALUE is the value of the qualifier-property, which may be a string or an array/hash depending on the property
+- `item_ID`
+- `item_CLAIMS` contains `propertyID`
+- `item_PROPERTY_ARRAY` is an array of data for a particular `propertyID` which contains one or many `propertyInstance` elements
+- `item_PROPERTY_VALUE` is the value of the `propertyInstance`, which may be a string or an array/hash depending on the property
+- `item_PROPERTY_QUALIFIERS` is an array of sub-properties for a particular `propertyID`, containing one or many `qualifier`=>`qualifierArray` elements
+- `item_PROPERTY_QUALIFIER_VALUE` is the value of the `qualifierInstance`, which may be a string or an array/hash depending on the property
 
+The script utilizes these more meaningful names which relate to the Wikibase data structure.
 
     ## import Ruby functions
     require 'json'
