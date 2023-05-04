@@ -1,4 +1,12 @@
-Insert text here
+In this completed loop script, every single value that we want to process or extract from the Wikibase JSON export is available.
+
+- item_ID
+- item_CLAIMS contains propertyID
+- item_PROPERTY_ARRAY is an array of data for a particular propertyID which contains a propertyInstance
+- item_PROPERTY_VALUE
+- item_PROPERTY_QUALIFIERS 
+- item_PROPERTY_QUALIFIER_VALUES
+
 
     ## import Ruby functions
     require 'json'
