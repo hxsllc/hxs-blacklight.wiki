@@ -113,6 +113,8 @@ The below code is broken into sections using "headers" that describe the role of
       value[type]    
     end
 
+### get_first_instance_of(claims)
+
     ##
     # Get the Wikibase 'instance of’ QID if there’s ‘P16’ ‘instance_of’ claim, if present.
     # Otherwise, return 'nil’. 
@@ -165,6 +167,18 @@ The below code is broken into sections using "headers" that describe the role of
       p get_value_by_type(claim, 'numeric-id')
     end
 
+### has_wikidata_id(claims)
+
+    def has_wikidata_id(claims)
+      return unless claims.instance_of?(Hash)
+      return unless claims[ID_WIKIDATA_QID]
+      return if claims[ID_WIKIDATA_QID].empty?
+
+      return true
+    end    
+
+### get_first_wikidata_id(claims)
+
     def get_first_wikidata_id(claims)
       return unless has_wikidata_id(claims)
 
@@ -175,13 +189,18 @@ The below code is broken into sections using "headers" that describe the role of
       get_value_by_type(claim, 'value')
     end    
 
-    def has_wikidata_id(claims)
+### has_external_uri(claims)
+This function helps avoid Ruby run-time crashes when encountering empty, nil, or wrong values
+
+    def has_external_uri(claims)
       return unless claims.instance_of?(Hash)
-      return unless claims[ID_WIKIDATA_QID]
-      return if claims[ID_WIKIDATA_QID].empty?
+      return unless claims[ID_EXTERNAL_URI]
+      return if claims[ID_EXTERNAL_URI].empty?
 
       return true
-    end    
+    end     
+
+### get_first_external_uri(claims)
 
     def get_first_external_uri(claims)
       return unless has_external_uri(claims)
@@ -192,14 +211,6 @@ The below code is broken into sections using "headers" that describe the role of
       #claim.dig('mainsnak', 'datavalue', 'value')
       get_value_by_type(claim, 'value')
     end       
-
-    def has_external_uri(claims)
-      return unless claims.instance_of?(Hash)
-      return unless claims[ID_EXTERNAL_URI]
-      return if claims[ID_EXTERNAL_URI].empty?
-
-      return true
-    end     
 
 ## INPUT / OUTPUT CONFIGURATION
 
