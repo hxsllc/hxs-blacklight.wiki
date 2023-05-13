@@ -354,5 +354,47 @@ This function helps avoid Ruby run-time crashes when encountering empty, nil, or
 
     end
 
+## SAMPLE OUTPUT
 
+	Wikibase item ID: Q942
+	Item instance: 2
+	P16 = {"entity-type"=>"item", "numeric-id"=>2, "id"=>"Q2"}
+	P38 = {"time"=>"+2023-03-02T00:00:00Z", "timezone"=>0, "before"=>0, "after"=>0, "precision"=>11, "calendarmodel"=>"http://www.wikidata.org/entity/Q1985727"}
+	P5 = Conception Abbey and Seminary
+	^-- P4 = Q821 > Conception Abbey and Seminary < https://www.wikidata.org/wiki/Q30257935
+	P6 = {"entity-type"=>"item", "numeric-id"=>4, "id"=>"Q4"}
+	P8 = CA 37
+	---
+
+	Wikibase item ID: Q943
+	Item instance: 1
+	P1 = DS135
+	P16 = {"entity-type"=>"item", "numeric-id"=>1, "id"=>"Q1"}
+	P2 = {"entity-type"=>"item", "numeric-id"=>942, "id"=>"Q942"}
+	---
+	
+	Wikibase item ID: Q944
+	Item instance: 3
+	P10 = Bible, O.T.
+	^-- P11 = Q809 > Bible < 
+	^-- P11 = Q810 > Old Testament < 
+	P14 = Brought from the library of Engelberg Abbey in Switzerland to Conception Abbey sometime before 1900.
+	^-- P15 = Q38 > Former owner < http://vocab.getty.edu/aat/300203630
+	^-- P17 = Q822 > Engelberg Abbey < https://www.wikidata.org/wiki/Q667880
+	P16 = {"entity-type"=>"item", "numeric-id"=>3, "id"=>"Q3"}
+	P21 = Latin
+	^-- P22 = Q118 > Latin < https://www.wikidata.org/wiki/Q397
+	P23 = s. XII, 1100-1199
+	^-- P24 = Q94 > twelfth century (dates CE) < http://vocab.getty.edu/aat/300404504
+	P26 = {"entity-type"=>"item", "numeric-id"=>15, "id"=>"Q15"}
+	P27 = Germany
+	^-- P28 = Q111 > Germany < http://vocab.getty.edu/tgn/7000084
+	P29 = Script, One fragment, recto & verso: Gothic book hand.
+	P3 = {"entity-type"=>"item", "numeric-id"=>943, "id"=>"Q943"}
+	P32 = One fragment, recto & verso: Latin.
+	P32 = One fragment, recto & verso: Recto, I Kings 3:17; verso, 1 Kings 17:5-6.
+	P33 = We thank Michael W. Heil for his work in making this description available.
+	P34 = {"time"=>"+2023-03-02T00:00:00Z", "timezone"=>0, "before"=>0, "after"=>0, "precision"=>11, "calendarmodel"=>"http://www.wikidata.org/entity/Q1985727"}
+	P35 = {"time"=>"+2023-03-02T00:00:00Z", "timezone"=>0, "before"=>0, "after"=>0, "precision"=>11, "calendarmodel"=>"http://www.wikidata.org/entity/Q1985727"}
+	P41 = https://iiif.archivelab.org/iiif/images_CA37_15/manifest.json
 `
