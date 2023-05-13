@@ -216,6 +216,7 @@ This function helps avoid Ruby run-time crashes when encountering empty, nil, or
 
     dir = File.dirname __FILE__
     importJSONfile = File.expand_path 'export-dev-0302.json', dir
+    sampleOutput = true  
 
 ## LOAD DATA
 
@@ -273,14 +274,17 @@ This function helps avoid Ruby run-time crashes when encountering empty, nil, or
       ## Retrieve the item ID (value)
       item_ID = item["id"]
 
-      puts "---"
-      puts item_ID
-
       ## Retrieve the item claims (deep array)
       item_CLAIMS = item["claims"]
 
       ## Retrieve the ID_INSTANCE_OF (deep dig into claims via get_first_instance_of method)
       item_INSTANCE_OF = get_first_instance_of item_CLAIMS
+
+      if sampleOutput then
+        puts "---"
+        puts "Wikibase item ID: #{item_ID}"
+        puts "Item instance: #{item_INSTANCE_OF}"
+      end
 
       ## Unlikely, but if there are no claims, skip to the next item
       next if item_CLAIMS.empty?
@@ -311,7 +315,7 @@ This function helps avoid Ruby run-time crashes when encountering empty, nil, or
 
             end
 
-            puts "#{propertyID} = #{item_PROPERTY_VALUE}"
+            if sampleOutput then puts "#{propertyID} = #{item_PROPERTY_VALUE}" end
 
             # Each property ID may be further described by an array of qualifiers, which are properties
             item_PROPERTY_QUALIFIERS = propertyInstance.dig "qualifiers"
@@ -335,18 +339,18 @@ This function helps avoid Ruby run-time crashes when encountering empty, nil, or
                     unless item_PROPERTY_QUALIFIER_VALUE_ID.nil?
                         item_PROPERTY_QUALIFIER_VALUE_LABEL = item_LABELS[item_PROPERTY_QUALIFIER_VALUE_ID]
                         item_PROPERTY_QUALIFIER_VALUE_URI = item_URIS[item_PROPERTY_QUALIFIER_VALUE_ID]
-                        puts "^-- #{qualifier} = #{item_PROPERTY_QUALIFIER_VALUE_ID} > #{item_PROPERTY_QUALIFIER_VALUE_LABEL} < #{item_PROPERTY_QUALIFIER_VALUE_URI}"
+                        if sampleOutput then puts "^-- #{qualifier} = #{item_PROPERTY_QUALIFIER_VALUE_ID} > #{item_PROPERTY_QUALIFIER_VALUE_LABEL} < #{item_PROPERTY_QUALIFIER_VALUE_URI}" end
                     end
 
                     # INSERT BUSINESS LOGIC
-                    # USE PROPERTY NAMES INSTEAD OF P-VALUES
+                    # USE PROPERTY CONSTANTS INSTEAD OF P-VALUES
                     # STANDARD CASE AND THEN EXCEPTIONS
 
                 end
             end
 
             # INSERT BUSINESS LOGIC WHEN NO QUALIFIERS
-            # USE PROPERT NAMES INSTEAD OF P-VALUES
+            # USE PROPERT CONSTANTS INSTEAD OF P-VALUES
             # STANDARD CASE AND THEN EXCEPTIONS
 
         end
