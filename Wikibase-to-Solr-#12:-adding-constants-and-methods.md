@@ -355,6 +355,7 @@ This function helps avoid Ruby run-time crashes when encountering empty, nil, or
     end
 
 ## SAMPLE OUTPUT
+The sample output shows the internal Wikibase item ID, the ID_INSTANCE_OF, all instances of properties in the claims, all values (without any additional business logic to translate hashes), and all sub-properties (qualifiers) of a property, including the internally referenced Wikibase item ID and its associated URL.
 
 	Wikibase item ID: Q942
 	Item instance: 2
