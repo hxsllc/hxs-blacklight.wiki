@@ -357,6 +357,8 @@ This function helps avoid Ruby run-time crashes when encountering empty, nil, or
 ## SAMPLE OUTPUT
 The sample output shows the internal Wikibase item ID, the ID_INSTANCE_OF, all instances of properties in the claims, all values (without any additional business logic to translate hashes), and all sub-properties (qualifiers) of a property, including the internally referenced Wikibase item ID and its associated URL.
 
+If every property or qualifier value was a string, as opposed to either a string or a hash, and if the DS2.0 requirements did not include combination, translation, modification, and/or generation of new fields based on the provided data, then the script could stop here and would be relatively straightforward.
+
 	Wikibase item ID: Q942
 	Item instance: 2
 	P16 = {"entity-type"=>"item", "numeric-id"=>2, "id"=>"Q2"}
