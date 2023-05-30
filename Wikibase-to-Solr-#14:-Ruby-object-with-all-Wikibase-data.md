@@ -542,3 +542,9 @@ As you can see:
 - Q156 is the **Holding** record (P16 = Q2 = Holding)
 - Q157 is the **Manuscript** record (P16 = Q1 = Manuscript) which links to Q156 via P2 
 - Q158 is the **DS2.0 Record** (P16 = Q3 = DS2.0 Record) which links to Q157 via P3
+
+The solution I came up with is to create LOOKUP ARRAYS for P2 values and P3 values, such that:
+- p2_ARRAY["Q157"] = Q156
+- p3_ARRAY["Q158"] = Q157
+
+When looping through each item, you can search for a P2/P3 property being present, and then simply translate it. In the case of P3, you must do a double translation - Q158 points to Q157, and Q157 points to Q156. These items can be merged into a single Solr output document. Note that Q156 does not contain any P2 or P3 properties, so the logic will simply skip this case.
