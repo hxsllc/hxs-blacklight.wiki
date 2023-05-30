@@ -457,6 +457,8 @@
 
 ## SAMPLE OUTPUT
 
+The below output represents ALL values needed to construct the Solr output, including Linked Data URI's and translation of Q-entities to their labels.
+
 ```
 {"Q156"=>
   {"P16"=>["Q2"],
@@ -514,3 +516,29 @@
    "P34"=>["+2023-03-02T00:00:00Z"],
    "P35"=>["+2023-03-02T00:00:00Z"]},
  ```
+
+## MERGING RECORDS
+
+The below shows the pattern of multiple Wikibase records representing a single manuscript item.
+
+```
+{"Q156"=>
+  {"P16"=>["Q2"],
+   "P38"=>["+2023-03-02T00:00:00Z"],
+   "P5"=>
+    ["State of California",
+     {"P4"=>
+       [{"State of California"=>"https://www.wikidata.org/wiki/Q5021042"}]}],
+   "P6"=>["Q4"],
+   "P8"=>["Sutro Collection MS 07"]},
+ "Q157"=>{"P1"=>["DS1"], "P16"=>["Q1"], **"P2"=>["Q156"]},
+ "Q158"=>
+   {"P16"=>["Q3"],
+   "P3"=>["Q157"], 
+   ...
+```
+
+As you can see:
+- Q156 is the **Holding** record (P16 = Q2 = Holding)
+- Q157 is the **Manuscript** record (P16 = Q1 = Manuscript) which links to Q156 via P2 
+- Q158 is the **DS2.0 Record** (P16 = Q3 = DS2.0 Record) which links to Q157 via P3
