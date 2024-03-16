@@ -472,3 +472,94 @@
 
     pp $solr_OBJECTS
 ```
+
+## OUTPUT
+
+```
+{"Q482"=>
+  {"QID"=>["Q482", "Q483", "Q484"],
+   "P16"=>["Q2", "Q1", "Q3"],
+   "P38"=>["+2022-12-23T00:00:00Z"],
+   "P5"=>
+    ["University of Pennsylvania",
+     {"P4"=>
+       [{"University of Pennsylvania"=>
+          "https://www.wikidata.org/wiki/Q49117"}]}],
+   "P6"=>["Q4"],
+   "P7"=>["9950320043503681"],
+   "P8"=>["LJS 191"],
+   "P9"=>
+    ["https://franklin.library.upenn.edu/catalog/FRANKLIN_9950320043503681"],
+   "P1"=>["DS101"],
+   "P2"=>["Q482"],
+   "P10"=>["Commentary on the Ephemerides of Regiomontanus"],
+   "P14"=>
+    ["Mariensüss, Bartholomäus, -1504",
+     {"P15"=>[{"Author"=>"http://vocab.getty.edu/aat/300025492"}]},
+     {"P17"=>
+       [{"Bartholomäus Mariensüss"=>
+          "https://www.wikidata.org/wiki/Q114242413"}]},
+     "Alleyn, James",
+     {"P15"=>[{"Former owner"=>"http://vocab.getty.edu/aat/300203630"}]},
+     {"P17"=>
+       [{"Sir James Alleyn"=>"https://www.wikidata.org/wiki/Q56063918"}]},
+     "Stanitz, John D",
+     {"P17"=>
+       [{"John D. Stanitz"=>"https://www.wikidata.org/wiki/Q114242546"}]}],
+   "P18"=>
+    ["Codices (bound manuscripts)",
+     {"P20"=>
+       [{"codices (bound manuscripts)"=>
+          "http://vocab.getty.edu/aat/300224200"}]},
+     "Commentaries",
+     {"P20"=>[{"commentaries"=>"http://vocab.getty.edu/aat/300026098"}]},
+     "Tables (documents)",
+     {"P20"=>[{"tables (documents)"=>"http://vocab.getty.edu/aat/300027364"}]},
+     "Treatises",
+     {"P20"=>[{"treatises"=>"http://vocab.getty.edu/aat/300026681"}]},
+     "Manuscripts, Renaissance",
+     {"P20"=>
+       [{"Manuscripts, Renaissance"=>"http://id.worldcat.org/fast/1008472"}]},
+     "Manuscripts, English (Middle)--15th century",
+     {"P20"=>
+       [{"Manuscripts, English (Middle)"=>
+          "http://id.worldcat.org/fast/1008329"}]},
+     {"P20"=>[{"Fifteenth century"=>"http://id.worldcat.org/fast/923962"}]}],
+   "P19"=>
+    ["Astrology",
+     {"P20"=>[{"Astrology"=>"http://id.worldcat.org/fast/819398"}]},
+     "Astrology--Early works to 1800",
+     {"P20"=>[{"Early works"=>"http://id.worldcat.org/fast/1411636"}]},
+     "Astronomy--Early works to 1800",
+     {"P20"=>[{"Astronomy"=>"http://id.worldcat.org/fast/819673"}]},
+     "Astronomy",
+     "Ephemerides",
+     {"P20"=>[{"Ephemerides"=>"http://id.worldcat.org/fast/913680"}]},
+     "Ephemerides--Early works to 1800"],
+   "P21"=>
+    ["Middle English",
+     {"P22"=>[{"Middle English"=>"https://www.wikidata.org/wiki/Q36395"}]}],
+   "P23"=>
+    ["1496",
+     {"P25"=>"+1401-01-01T00:00:00Z"},
+     {"P24"=>
+       [{"fifteenth century (dates CE)"=>
+          "http://vocab.getty.edu/aat/300404465"}]},
+     {"P37"=>"+1496-01-01T00:00:00Z"},
+     {"P36"=>"+1496-12-31T00:00:00Z"}],
+   "P29"=>
+    ["Extent: 18 leaves : paper ; 190 x 140 (170 x 112) mm bound to 197 x 150 mm."],
+   "P3"=>["Q483"],
+   "P30"=>
+    ["paper", {"P31"=>[{"Paper"=>"http://vocab.getty.edu/aat/300014109"}]}],
+   "P32"=>
+    ["The first part of Bute MS 13 (f. 1r-46v), including a copy of Chaucer's Treatise on the astrolabe, was purchased after 1988 by Shozo Asahata (Nara, Japan)
+, current location unknown (Kurtz and Voigts).",
+     "Ms. codex.",
+     "Title supplied by cataloger (Kurtz and Voigts)."],
+   "P34"=>["+2022-12-23T00:00:00Z"],
+   "P35"=>["+2022-12-23T00:00:00Z"],
+   "P41"=>
+    ["https://colenda.library.upenn.edu/phalt/iiif/2/81431-p3g63j/manifest"],
+   "P26"=>["Q14"]},
+```
