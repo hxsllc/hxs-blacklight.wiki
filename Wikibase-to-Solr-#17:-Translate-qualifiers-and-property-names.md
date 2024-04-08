@@ -1,15 +1,14 @@
-```
 ## RUBY FUNCTIONS
-
+```
     require 'json'
     require 'csv'
     require 'date'
     require 'time'
     require 'optparse'
     require 'debug'
-
+```
 ## CONSTANTS
-
+```
     ID_DS_ID                                 = "P1"
     ID_MANUSCRIPT_HOLDING                    = "P2"
     ID_DESCRIBED_MANUSCRIPT                  = "P3"
@@ -61,9 +60,9 @@
     ID_OWNER                                 = "P1001"
     ID_SCRIBE                                = "P1002"
     ID_ARTIST                                = "P1003"
-
+```
 ## HELPER METHODS
-
+```
     ##
     # For either an Item, a claim property, or a qualifier property, return the value
     # specified by 'type'. This method works nested hashes with the structure:
@@ -275,31 +274,33 @@
         $ruby_OBJECTS[id][fieldname] ||= []
         $ruby_OBJECTS[id][fieldname] << formatted unless $ruby_OBJECTS[id][fieldname].include? formatted
     end
-
+```
 ## INPUT / OUTPUT CONFIGURATION
-
+```
     dir = File.dirname __FILE__
     importJSONfile = File.expand_path 'export-2024-02-06.json', dir
     importPropertyFile = File.expand_path 'solr-property-names.csv', dir
-
+```
 ## LOAD DATA
-
+```
     data = JSON.load_file importJSONfile
-
+```
 ## POPULATE LOOKUP ARRAYS (Wikibase items with INSTANCE_OF = Q4-Q17)
-
+```
     $property_NAMES={}
     $item_LABELS = {}
     $item_URIS = {}
-
-## LOAD PROPERTY NAMES < from property-names.csv
-
+```
+## LOAD PROPERTY NAMES 
+```
     CSV.foreach(importPropertyFile, col_sep: ",", liberal_parsing: true) do |line|
         @propertyName = line[0]
         $property_NAMES[@propertyName] = line[1]
     end
-
-## LOOP through every item from the Wikibase JSON export to populate item_LABELS and item_URIS
+```
+## POPULATE LOOKUP ARRAYS
+```
+    ## LOOP through every item from the Wikibase JSON export to populate item_LABELS and item_URIS
     data.each do |item|
 
       ## item.keys = ["type", "id", "labels", "descriptions", "aliases", "claims", "sitelinks", "lastrevid"]
@@ -329,9 +330,10 @@
 
       end
     end
-
-## CONSTRUCT RUBY OBJECTS (Wikibase items with INSTANCE_OF = Q1-Q3)
-
+```
+## CONSTRUCT RUBY OBJECTS 
+```
+    ## Wikibase items with INSTANCE_OF = Q1-Q3\
     ## Extract all values from Wikibase JSON into a Ruby hash
     $ruby_OBJECTS = {}
     ## Used to combine e.g. Q482 + Q483 + Q484 into a single object (document)
@@ -606,4 +608,56 @@
     end
 
     pp $ruby_OBJECTS
+```
+## OUTPUT
+```
+{"Q482"=>
+  {"QID"=>["Q482", "Q483", "Q484"],
+   "instance_of"=>["Holding", "Manuscript", "DS 2.0 Record"],
+   "start_time"=>["+2022-12-23T00:00:00Z"],
+   "institution_authority"=>[{"University of Pennsylvania"=>[{"University of Pennsylvania"=>"https://www.wikidata.org/wiki/Q49117"}]}],
+   "holding_status"=>["Current"],
+   "institutional_id"=>["9950320043503681"],
+   "shelfmark"=>["LJS 191"],
+   "institutional_record"=>["https://franklin.library.upenn.edu/catalog/FRANKLIN_9950320043503681"],
+   "id"=>["DS101"],
+   "manuscript_holding"=>["Q482"],
+   "title"=>["Commentary on the Ephemerides of Regiomontanus"],
+   "author"=>[{"Mariensüss, Bartholomäus, -1504"=>[{"Bartholomäus Mariensüss"=>"https://www.wikidata.org/wiki/Q114242413"}]}],
+   "owner"=>
+    [{"Alleyn, James"=>[{"Sir James Alleyn"=>"https://www.wikidata.org/wiki/Q56063918"}]},
+     {"Stanitz, John D"=>[{"John D. Stanitz"=>"https://www.wikidata.org/wiki/Q114242546"}]}],
+   "term"=>
+    [{"Codices (bound manuscripts)"=>[{"codices (bound manuscripts)"=>"http://vocab.getty.edu/aat/300224200"}]},
+     {"Commentaries"=>[{"commentaries"=>"http://vocab.getty.edu/aat/300026098"}]},
+     {"Tables (documents)"=>[{"tables (documents)"=>"http://vocab.getty.edu/aat/300027364"}]},
+     {"Treatises"=>[{"treatises"=>"http://vocab.getty.edu/aat/300026681"}]},
+     {"Manuscripts, Renaissance"=>[{"Manuscripts, Renaissance"=>"http://id.worldcat.org/fast/1008472"}]},
+     {"Manuscripts, English (Middle)--15th century"=>[{"Manuscripts, English (Middle)"=>"http://id.worldcat.org/fast/1008329"}]},
+     {"Manuscripts, English (Middle)--15th century"=>[{"Fifteenth century"=>"http://id.worldcat.org/fast/923962"}]},
+     {"Astrology"=>[{"Astrology"=>"http://id.worldcat.org/fast/819398"}]},
+     {"Astrology--Early works to 1800"=>[{"Astrology"=>"http://id.worldcat.org/fast/819398"}]},
+     {"Astrology--Early works to 1800"=>[{"Early works"=>"http://id.worldcat.org/fast/1411636"}]},
+     {"Astronomy--Early works to 1800"=>[{"Astronomy"=>"http://id.worldcat.org/fast/819673"}]},
+     {"Astronomy--Early works to 1800"=>[{"Early works"=>"http://id.worldcat.org/fast/1411636"}]},
+     {"Astronomy"=>[{"Astronomy"=>"http://id.worldcat.org/fast/819673"}]},
+     {"Ephemerides"=>[{"Ephemerides"=>"http://id.worldcat.org/fast/913680"}]},
+     {"Ephemerides--Early works to 1800"=>[{"Ephemerides"=>"http://id.worldcat.org/fast/913680"}]},
+     {"Ephemerides--Early works to 1800"=>[{"Early works"=>"http://id.worldcat.org/fast/1411636"}]}],
+   "language"=>[{"Middle English"=>[{"Middle English"=>"https://www.wikidata.org/wiki/Q36395"}]}],
+   "century"=>[{"1496"=>1401}],
+   "century_recorded"=>[{"1496"=>[{"fifteenth century (dates CE)"=>"http://vocab.getty.edu/aat/300404465"}]}],
+   "earliest"=>[{"1496"=>1496}],
+   "latest"=>[{"1496"=>1496}],
+   "physical_description"=>["Extent: 18 leaves : paper ; 190 x 140 (170 x 112) mm bound to 197 x 150 mm."],
+   "described_manuscript"=>["Q483"],
+   "material"=>[{"paper"=>[{"Paper"=>"http://vocab.getty.edu/aat/300014109"}]}],
+   "note"=>
+    ["The first part of Bute MS 13 (f. 1r-46v), including a copy of Chaucer's Treatise on the astrolabe, was purchased after 1988 by Shozo Asahata (Nara, Japan), current location unknown (Kurtz and Voigts).",
+     "Ms. codex.",
+     "Title supplied by cataloger (Kurtz and Voigts)."],
+   "date_added"=>["+2022-12-23T00:00:00Z"],
+   "date_updated"=>["+2022-12-23T00:00:00Z"],
+   "iiif_manifest"=>["https://colenda.library.upenn.edu/phalt/iiif/2/81431-p3g63j/manifest"],
+   "dated"=>["Dated"]}}
 ```
