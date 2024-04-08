@@ -1,14 +1,13 @@
-```
 ## RUBY FUNCTIONS
-
+```
     require 'json'
     require 'csv'
     require 'date'
     require 'time'
     require 'optparse'
-
+```
 ## CONSTANTS
-
+```
     ID_DS_ID                                 = "P1"
     ID_MANUSCRIPT_HOLDING                    = "P2"
     ID_DESCRIBED_MANUSCRIPT                  = "P3"
@@ -56,9 +55,9 @@
     ID_EQUIVALENT_PROPERTY                   = "P45"
     ID_FORMATTER_URL                         = "P46"
     ID_SUBCLASS_OF                           = "P47"
-
+```
 ## HELPER METHODS
-
+```
     ##
     # For either an Item, a claim property, or a qualifier property, return the value
     # specified by 'type'. This method works nested hashes with the structure:
@@ -283,18 +282,18 @@
         $solr_OBJECTS[id][fieldname] ||= []
         $solr_OBJECTS[id][fieldname] << formatted unless $solr_OBJECTS[id][fieldname].include? formatted
     end
-
+```
 ## INPUT / OUTPUT CONFIGURATION
-
+```
     dir = File.dirname __FILE__
     importJSONfile = File.expand_path 'export-2024-02-06.json', dir
-
+```
 ## LOAD DATA
-
+```
     data = JSON.load_file importJSONfile
-
+```
 ## POPULATE LOOKUP ARRAYS (Wikibase items with INSTANCE_OF = Q4-Q17)
-
+```
     $item_LABELS = {}
     $item_URIS = {}
 
@@ -332,9 +331,9 @@
 
       end
     end
-
+```
 ## CONSTRUCT RUBY OBJECTS (Wikibase items with INSTANCE_OF = Q1-Q3)
-
+```
     $solr_OBJECTS = {}
     combined_ITEM_ID = ""
 
